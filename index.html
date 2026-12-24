@@ -476,6 +476,63 @@
     z-index: 0;
     pointer-events: none;
   }
+  body.xmas {
+    --bg: #070808;
+    --text: #dfe3d3;
+    --muted: #a3a898;
+    --accent: #dfe3d3;
+    --border: #3a3f39;
+    --hover-bg: rgba(211, 18, 31, 0.14);
+    --hover-border: #d3121f;
+    --blob-bg: #16191a;
+  }
+  body.xmas #bg-canvas { display: none; }
+  .xmas-party { margin: 0 0 2.5rem; }
+  .xmas-status {
+    margin: 0 0 1rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .xmas-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+  .xmas-card {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--text);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: zoom-in;
+  }
+  .xmas-card img, .xmas-zoom img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .xmas-card span { display: block; margin-top: 0.5rem; }
+  .xmas-card strong { display: block; }
+  .xmas-card:focus-visible, .xmas-zoom:focus-visible { outline: 2px solid #d3121f; outline-offset: 3px; }
+  .xmas-zoom {
+    padding: 0;
+    border: 0;
+    background: none;
+    width: min(94vw, 66vh);
+    cursor: zoom-out;
+  }
+  .xmas-zoom::backdrop { background: rgba(0, 0, 0, 0.85); }
+  #xmas-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+    pointer-events: none;
+  }
   .moon {
     margin-top: 3.5rem;
   }
@@ -1243,6 +1300,7 @@
   <script src="js/featured-video.js?v=20260928"></script>
   <script src="js/fiesta.js?v=20260928"></script>
   <script src="js/halloween.js?v=20260928"></script>
+  <script src="js/christmas.js?v=20261224"></script>
   <script src="js/moon.js?v=20260928"></script>
   <script src="js/pong.js?v=20260928"></script>
   <script src="js/sale-expiry.js?v=20261108"></script>
